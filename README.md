@@ -1,4 +1,4 @@
-# Bonjour, je suis Jérémie Tanfo 👋
+# Bonjour, je suis Jeremie Tanfo 
 
 Étudiant en **Réseaux & cybersécurité  / Architecture des Systèmes d'Information** (UTT — Université de Technologie de Troyes), passionné par le **Reseaux**, l'**IA appliquée**, les **applications mobiles** et l'**systeme d'information**.
 
