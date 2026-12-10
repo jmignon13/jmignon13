@@ -1,6 +1,6 @@
 # Bonjour, je suis Jérémie Tanfo 👋
 
-Étudiant en **Réseaux & Télécommunications / Architecture des Systèmes d'Information** (UTT — Université de Technologie de Troyes), passionné par le **développement logiciel full-stack**, l'**IA appliquée**, les **applications mobiles** et l'**ingénierie réseaux**.
+Étudiant en **Réseaux & cybersécurité  / Architecture des Systèmes d'Information** (UTT — Université de Technologie de Troyes), passionné par le **Reseaux**, l'**IA appliquée**, les **applications mobiles** et l'**systeme d'information**.
 
 Ce profil rassemble mes projets techniques clés, chacun documenté avec son architecture, sa stack et son guide d'installation.
 
@@ -39,7 +39,7 @@ Ce profil rassemble mes projets techniques clés, chacun documenté avec son arc
 ## Compétences techniques
 
 - **Backend & IA** : Python, FastAPI, SQLAlchemy, Alembic, Ollama (LLM locaux), Pytest, Symfony / PHP
-- **Frontend & Mobile** : React, Next.js, TypeScript, Vite, Expo / React Native, Leaflet, PWA
+- **Frontend & Mobile** : React, Next.js, TypeScript, Vite, Expo / React Native
 - **Bases de données** : PostgreSQL (`pgvector`), SQLite, MySQL
 - **Réseaux & Systèmes** : Cisco Packet Tracer, GNS3, VLAN / 802.1Q, VLSM, Routage inter-VLAN, Linux, Docker, Git / GitHub
 
